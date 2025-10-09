@@ -5,16 +5,24 @@ import './App.css'
 import QueryBuilder from './Components/Querybuilder'
 import Dropdown from './Components/Dropdown'
 import Group from './Components/Group'
+import PasswordGenerator from './Components/PasswordGenerator'
+import CurrencyConverter from './Components/CurrencyConverter'
+import InputBox from './Components/Inputbox'
+import LoginForm from './Components/LoginForm'
+import UserContextProvider from './Context/userContextProvider'
+import Login from './Components/Login'
+import Profile from './Components/Profile'
+import { Routes } from 'react-router-dom'
+
 
 
 function App() {
-  const [count, setCount] = useState(0)
 
-  return (
-    <>
+  return (  
     <QueryBuilder/>
-    </>
-  )
+
+    )
 }
 
 export default App
+

@@ -2,6 +2,8 @@ import React from "react";
 import Condition from "./Condition";
 
 const Group = ({ group, onChange, onRemove }) => {
+
+  
   const handleItemChange = (index, updatedItem) => {
     const updated = [...group.conditions];
     updated[index] = updatedItem;
