@@ -13,13 +13,14 @@ import UserContextProvider from './Context/userContextProvider'
 import Login from './Components/Login'
 import Profile from './Components/Profile'
 import { Routes } from 'react-router-dom'
+import ThemeSwitcher from './Components/ThemeSwitcher'
 
 
 
 function App() {
 
   return (  
-    <QueryBuilder/>
+    <ThemeSwitcher/>
 
     )
 }

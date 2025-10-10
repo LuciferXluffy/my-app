@@ -48,8 +48,8 @@ const PasswordGenerator = () => {
           <div className="flex item-center gap-x-1">
             <input
               type="range"
-              min={8}
-              max={100}
+              min={0}
+              max={10}
               value={length}
               className="cursor-pointer"
               onChange={(e) => setLength(e.target.value)}
