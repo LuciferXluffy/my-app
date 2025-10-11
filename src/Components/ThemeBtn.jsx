@@ -10,7 +10,7 @@ export default function ThemeBtn() {
     } else {
       lightTheme();
     }
-    
+    console.log(darkmodestatus)
   };
   return (
     <label className="relative inline-flex items-center cursor-pointer">

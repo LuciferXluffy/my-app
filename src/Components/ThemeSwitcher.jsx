@@ -1,4 +1,4 @@
-import React, { useState , useEffect} from "react";
+import React, { useState, useEffect } from "react";
 import { ThemeProvider } from "../Context/Theme";
 import Card from "./Card";
 import ThemeBtn from "./ThemeBtn";
@@ -16,6 +16,7 @@ const ThemeSwitcher = () => {
     document.querySelector("html").classList.remove("light", "dark");
     document.querySelector("html").classList.add(themeMode);
   }, [themeMode]);
+  
   return (
     <ThemeProvider value={{ themeMode, darkTheme, lightTheme }}>
       <div className="flex flex-wrap min-h-screen items-center">

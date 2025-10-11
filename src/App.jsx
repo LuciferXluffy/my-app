@@ -12,16 +12,16 @@ import LoginForm from './Components/LoginForm'
 import UserContextProvider from './Context/userContextProvider'
 import Login from './Components/Login'
 import Profile from './Components/Profile'
-import { Routes } from 'react-router-dom'
+import { Route, Routes } from 'react-router-dom'
 import ThemeSwitcher from './Components/ThemeSwitcher'
+import Todo from './Components/Todo'
 
 
 
 function App() {
 
   return (  
-    <ThemeSwitcher/>
-
+    <Todo/>
     )
 }
 
