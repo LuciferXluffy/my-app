@@ -15,13 +15,14 @@ import Profile from './Components/Profile'
 import { Route, Routes } from 'react-router-dom'
 import ThemeSwitcher from './Components/ThemeSwitcher'
 import Todo from './Components/Todo'
+import Int from './Components/Int'
 
 
 
 function App() {
 
   return (  
-    <Todo/>
+    <Int/>
     )
 }
 
